@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ridealv.github.io/sitemap.xml
